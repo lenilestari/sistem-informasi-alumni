@@ -1,0 +1,50 @@
+
+  GET|HEAD  / .......................................................................................................................... 
+  POST      _ignition/execute-solution ................... ignition.executeSolution GǦ Spatie\LaravelIgnition GǦ ExecuteSolutionController
+  GET|HEAD  _ignition/health-check ............................... ignition.healthCheck GǦ Spatie\LaravelIgnition GǦ HealthCheckController
+  POST      _ignition/update-config ............................ ignition.updateConfig GǦ Spatie\LaravelIgnition GǦ UpdateConfigController
+  GET|HEAD  admin .................................................................................. admin.index GǦ AdminController@index
+  GET|HEAD  api/user ................................................................................................................... 
+  GET|HEAD  dashboard ........................................................................................................ dashboard
+  GET|HEAD  forgot-password .................................... password.request GǦ Laravel\Fortify GǦ PasswordResetLinkController@create
+  POST      forgot-password ....................................... password.email GǦ Laravel\Fortify GǦ PasswordResetLinkController@store
+  POST      jobs ...................................................................................... jobs.store GǦ JobController@store
+  GET|HEAD  jobs/create ............................................................................. jobs.create GǦ JobController@create
+  GET|HEAD  livewire/livewire.js ........................................... Livewire\Mechanisms GǦ FrontendAssets@returnJavaScriptAsFile
+  GET|HEAD  livewire/livewire.min.js.map ..................................................... Livewire\Mechanisms GǦ FrontendAssets@maps
+  GET|HEAD  livewire/preview-file/{filename} .................. livewire.preview-file GǦ Livewire\Features GǦ FilePreviewController@handle
+  POST      livewire/update ........................................ livewire.update GǦ Livewire\Mechanisms GǦ HandleRequests@handleUpdate
+  POST      livewire/upload-file ................................ livewire.upload-file GǦ Livewire\Features GǦ FileUploadController@handle
+  GET|HEAD  login ...................................................... login GǦ Laravel\Fortify GǦ AuthenticatedSessionController@create
+  POST      login ................................................. login.store GǦ Laravel\Fortify GǦ AuthenticatedSessionController@store
+  POST      logout ................................................... logout GǦ Laravel\Fortify GǦ AuthenticatedSessionController@destroy
+  GET|HEAD  posts ................................................................................... posts.index GǦ PostController@index
+  POST      posts ................................................................................... posts.store GǦ PostController@store
+  GET|HEAD  posts/create .......................................................................... posts.create GǦ PostController@create
+  PUT       posts/{id} ............................................................................ posts.update GǦ PostController@update
+  DELETE    posts/{id} .......................................................................... posts.destroy GǦ PostController@destroy
+  GET|HEAD  posts/{id}/edit ........................................................................... posts.edit GǦ PostController@edit
+  GET|HEAD  register ...................................................... register GǦ Laravel\Fortify GǦ RegisteredUserController@create
+  POST      register ................................................. register.store GǦ Laravel\Fortify GǦ RegisteredUserController@store
+  POST      reset-password ............................................. password.update GǦ Laravel\Fortify GǦ NewPasswordController@store
+  GET|HEAD  reset-password/{token} ..................................... password.reset GǦ Laravel\Fortify GǦ NewPasswordController@create
+  GET|HEAD  sanctum/csrf-cookie ...................................... sanctum.csrf-cookie GǦ Laravel\Sanctum GǦ CsrfCookieController@show
+  GET|HEAD  two-factor-challenge ................... two-factor.login GǦ Laravel\Fortify GǦ TwoFactorAuthenticatedSessionController@create
+  POST      two-factor-challenge .............. two-factor.login.store GǦ Laravel\Fortify GǦ TwoFactorAuthenticatedSessionController@store
+  GET|HEAD  user/confirm-password .............................. password.confirm GǦ Laravel\Fortify GǦ ConfirmablePasswordController@show
+  POST      user/confirm-password ....................... password.confirm.store GǦ Laravel\Fortify GǦ ConfirmablePasswordController@store
+  GET|HEAD  user/confirmed-password-status ............ password.confirmation GǦ Laravel\Fortify GǦ ConfirmedPasswordStatusController@show
+  POST      user/confirmed-two-factor-authentication two-factor.confirm GǦ Laravel\Fortify GǦ ConfirmedTwoFactorAuthenticationController@GǪ
+  PUT       user/password ........................................... user-password.update GǦ Laravel\Fortify GǦ PasswordController@update
+  GET|HEAD  user/profile ................................................. profile.show GǦ Laravel\Jetstream GǦ UserProfileController@show
+  PUT       user/profile-information ........... user-profile-information.update GǦ Laravel\Fortify GǦ ProfileInformationController@update
+  POST      user/two-factor-authentication ............... two-factor.enable GǦ Laravel\Fortify GǦ TwoFactorAuthenticationController@store
+  DELETE    user/two-factor-authentication ............ two-factor.disable GǦ Laravel\Fortify GǦ TwoFactorAuthenticationController@destroy
+  GET|HEAD  user/two-factor-qr-code .............................. two-factor.qr-code GǦ Laravel\Fortify GǦ TwoFactorQrCodeController@show
+  GET|HEAD  user/two-factor-recovery-codes .................. two-factor.recovery-codes GǦ Laravel\Fortify GǦ RecoveryCodeController@index
+  POST      user/two-factor-recovery-codes ....... two-factor.regenerate-recovery-codes GǦ Laravel\Fortify GǦ RecoveryCodeController@store
+  GET|HEAD  user/two-factor-secret-key ..................... two-factor.secret-key GǦ Laravel\Fortify GǦ TwoFactorSecretKeyController@show
+
+                                                                                                                     Showing [45] routes
+
+
